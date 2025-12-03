@@ -1,0 +1,21 @@
+Instance launch output:
+i-0a4cdff5b7837b01e
+Public IP: 52.23.166.150
+
+Break 1: curl localhost
+curl: (7) Failed to connect to localhost port 80 after 0 ms: Couldn't connect to server
+
+Fix 1: curl localhost
+Web OK
+
+Break 2: curl localhost
+Apache default test page
+
+Fix 2: curl localhost
+Recovered
+
+Break 3: curl localhost
+Permission denied
+
+Fix 3: curl localhost
+Recovered
